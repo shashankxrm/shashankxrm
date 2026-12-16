@@ -24,14 +24,14 @@ Go &nbsp;·&nbsp; C++ &nbsp;·&nbsp; Java &nbsp;·&nbsp; Kubernetes &nbsp;·&nbs
 
 ## Open Source Work
 
-<p align="center"><b>25 merged PRs across 5 CNCF projects</b></p>
+<p align="center"><b>31 merged PRs across 5 CNCF projects</b></p>
 
 <div align="center">
 
 <table>
   <tr>
     <td><a href="https://github.com/oras-project/oras-go/pulls?q=is%3Apr+author%3Ashashankxrm+is%3Amerged"><img src="https://img.shields.io/badge/ORAS-1E3A8A?style=for-the-badge" alt="ORAS" /></a></td>
-    <td>Bearer-realm SSRF denylist, copy concurrency 3→8, push digest verification, credential-log redaction, &gt;8 GiB PAX tar reads, containers/image-compatible <code>auth.json</code> lookup, and OCI reference-name validation</td>
+    <td>Bearer-realm SSRF denylist, copy concurrency 3→8, push digest verification, credential-log redaction, &gt;8 GiB PAX tar reads, containers/image-compatible <code>auth.json</code> lookup, and HTTP/1.1 blob uploads</td>
   </tr>
   <tr>
     <td><a href="https://github.com/trickstercache/trickster/pulls?q=is%3Apr+author%3Ashashankxrm+is%3Amerged"><img src="https://img.shields.io/badge/Trickster-115E59?style=for-the-badge" alt="Trickster" height="50" width="160" /></a></td>
