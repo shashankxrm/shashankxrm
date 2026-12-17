@@ -5,7 +5,7 @@ Merged upstream work across CNCF projects: registry security, proxy reliability,
 </p>
 
 <p align="center">
-<b>31 merged PRs</b> &nbsp;·&nbsp; <b>5 CNCF projects</b> &nbsp;·&nbsp; last updated 2026-12-16
+<b>32 merged PRs</b> &nbsp;·&nbsp; <b>5 CNCF projects</b> &nbsp;·&nbsp; last updated 2026-12-17
 </p>
 
 <p align="center"><sub>⭐ = core contribution, the ones I go deepest on &nbsp;·&nbsp; dates are merge dates (UTC)</sub></p>
@@ -19,7 +19,7 @@ Merged upstream work across CNCF projects: registry security, proxy reliability,
 | [ORAS](#oras--oras-go) | OCI registry client library | Go | 15 |
 | [Trickster](#trickster) | HTTP reverse-proxy cache for time-series DBs | Go | 2 |
 | [OpenTelemetry C++](#opentelemetry-c) | OpenTelemetry API and SDK for C++ | C++ | 3 |
-| [Kepler](#kepler) | Kubernetes energy/power exporter | Go · Helm | 9 |
+| [Kepler](#kepler) | Kubernetes energy/power exporter | Go · Helm | 10 |
 | [Keycloak](#keycloak) | Identity and access management | Java · TS | 2 |
 
 ---
@@ -86,6 +86,7 @@ Merged upstream work across CNCF projects: registry security, proxy reliability,
 | [#2765](https://github.com/sustainable-computing-io/kepler/pull/2765) | Three collection tests stepped `FakeClock` before the waiter, so collections never fired; they now wait first | [#2755](https://github.com/sustainable-computing-io/kepler/issues/2755) | 2026‑11‑23 |
 | [#2779](https://github.com/sustainable-computing-io/kepler/pull/2779) | e2e `monitor.staleness` was 10s vs a 3s interval (~every 12s). Set to the 500ms default so each tick refreshes | — | 2026‑11‑26 |
 | [#2762](https://github.com/sustainable-computing-io/kepler/pull/2762) | Proportional-attribution e2e only logged the 75/25 ratio and skipped missing workloads; it now asserts the ratio | [#2761](https://github.com/sustainable-computing-io/kepler/issues/2761) | 2026‑12‑03 |
+| [#2847](https://github.com/sustainable-computing-io/kepler/pull/2847) | Pod informer comments and the developer config doc were out of sync with #2835; they now match the current code | [#2843](https://github.com/sustainable-computing-io/kepler/issues/2843) | 2026‑12‑16 |
 
 ---
 
@@ -107,7 +108,6 @@ Merged upstream work across CNCF projects: registry security, proxy reliability,
 - 🟡 **Tekton** [tektoncd/operator#4124](https://github.com/tektoncd/operator/pull/4124): inject `STATEFUL_REPLICA_COUNT` so ordinal election can validate replicas
 - 🟡 **Kepler** [#2770](https://github.com/sustainable-computing-io/kepler/pull/2770): keep same-label hwmon zones separate instead of summing them
 - 🟡 **Kepler** [#2822](https://github.com/sustainable-computing-io/kepler/pull/2822): draft proposal for idle power attribution
-- 🟡 **Kepler** [#2847](https://github.com/sustainable-computing-io/kepler/pull/2847): sync pod informer docs and comments with the code
 - 🟡 **OpenTelemetry Collector Contrib** [#54382](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54382): promote the `receiver.prometheus.EmitServerPortAsInt` feature gate to beta
 
 <p align="center"><sub>All merged PRs: <a href="https://github.com/pulls?q=is%3Apr+author%3Ashashankxrm+is%3Amerged">github.com/pulls?q=author:shashankxrm is:merged</a></sub></p>

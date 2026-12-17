@@ -24,7 +24,7 @@ Go &nbsp;·&nbsp; C++ &nbsp;·&nbsp; Java &nbsp;·&nbsp; Kubernetes &nbsp;·&nbs
 
 ## Open Source Work
 
-<p align="center"><b>31 merged PRs across 5 CNCF projects</b></p>
+<p align="center"><b>32 merged PRs across 5 CNCF projects</b></p>
 
 <div align="center">
 
